@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <rect width="512" height="512" rx="112" fill="#4A7C59"/>
+  <!-- Leaf/plant form -->
+  <path d="M256 400 C256 400 168 328 168 240 C168 187.961 207.961 146 256 146 C304.039 146 344 187.961 344 240 C344 328 256 400 256 400Z" fill="#F5F0E8" opacity="0.92"/>
+  <!-- Stem -->
+  <path d="M256 400 L256 200" stroke="#4A7C59" stroke-width="14" stroke-linecap="round"/>
+  <!-- Left branch -->
+  <path d="M256 300 C256 300 224 270 196 276" stroke="#4A7C59" stroke-width="12" stroke-linecap="round"/>
+  <!-- Right branch -->
+  <path d="M256 252 C256 252 288 222 316 228" stroke="#4A7C59" stroke-width="12" stroke-linecap="round"/>
+</svg>

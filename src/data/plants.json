@@ -1,0 +1,632 @@
+{
+  "rose": {
+    "id": "rose",
+    "name": "Rose",
+    "emoji": "🌹",
+    "category": "shrub",
+    "description": "Classic flowering shrub prized for blooms and fragrance.",
+    "compatibleZones": ["3","4","5","6","7","8","9"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 3,
+        "rainfallSkipThresholdMM": 20,
+        "heatThresholdF": 88,
+        "heatFrequencyDays": 2,
+        "heatTimingRecommendation": "early morning (before 8am)",
+        "notes": "Water at the base; avoid wetting foliage to reduce disease."
+      },
+      "fertilizing": {
+        "schedule": "spring-fall",
+        "months": [3, 4, 9],
+        "product": "rose fertilizer or balanced 10-10-10"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [3, 4], "label": "Spring shaping", "notes": "Cut back to outward-facing buds; remove dead canes." },
+          { "months": [11, 12], "label": "Fall cleanup", "notes": "Light tidy; do not hard prune in fall." }
+        ]
+      }
+    }
+  },
+
+  "tomato": {
+    "id": "tomato",
+    "name": "Tomato",
+    "emoji": "🍅",
+    "category": "vegetable",
+    "description": "Warm-season fruiting vegetable; needs consistent moisture.",
+    "compatibleZones": ["4","5","6","7","8","9","10"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 2,
+        "rainfallSkipThresholdMM": 15,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 1,
+        "heatTimingRecommendation": "early morning (before 8am)",
+        "notes": "Consistent moisture prevents blossom end rot and cracking."
+      },
+      "fertilizing": {
+        "schedule": "monthly-growing-season",
+        "months": [5, 6, 7, 8],
+        "product": "tomato fertilizer (low nitrogen once fruiting)"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [6, 7, 8], "label": "Sucker removal", "notes": "Pinch suckers in leaf axils for indeterminate varieties." }
+        ]
+      }
+    }
+  },
+
+  "lavender": {
+    "id": "lavender",
+    "name": "Lavender",
+    "emoji": "💜",
+    "category": "herb",
+    "description": "Drought-tolerant perennial herb with fragrant purple blooms.",
+    "compatibleZones": ["5","6","7","8","9"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 10,
+        "rainfallSkipThresholdMM": 10,
+        "heatThresholdF": 95,
+        "heatFrequencyDays": 7,
+        "heatTimingRecommendation": "early morning",
+        "notes": "Lavender is drought-tolerant; overwatering is the most common mistake."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4],
+        "product": "low-nitrogen fertilizer or none (poor soil encouraged)"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [3, 4], "label": "Spring shaping", "notes": "Cut back by one-third; do not cut into woody stems." },
+          { "months": [8, 9], "label": "Post-bloom trim", "notes": "Deadhead spent blooms to encourage reblooming." }
+        ]
+      }
+    }
+  },
+
+  "hydrangea": {
+    "id": "hydrangea",
+    "name": "Hydrangea",
+    "emoji": "💐",
+    "category": "shrub",
+    "description": "Beloved for large, showy blooms; prefers consistent moisture.",
+    "compatibleZones": ["3","4","5","6","7","8","9"],
+    "defaultSunlight": "partial",
+    "care": {
+      "watering": {
+        "frequencyDays": 3,
+        "rainfallSkipThresholdMM": 18,
+        "heatThresholdF": 85,
+        "heatFrequencyDays": 1,
+        "heatTimingRecommendation": "early morning",
+        "notes": "Hydrangeas wilt dramatically when thirsty; morning watering is best."
+      },
+      "fertilizing": {
+        "schedule": "spring-fall",
+        "months": [4, 5, 8],
+        "product": "balanced slow-release fertilizer"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [7, 8], "label": "Post-bloom deadhead", "notes": "Remove spent blooms on bigleaf varieties after flowering." },
+          { "months": [2, 3], "label": "Spring cleanup", "notes": "Prune smooth/panicle hydrangeas hard in late winter; do NOT prune bigleaf in fall." }
+        ]
+      }
+    }
+  },
+
+  "hosta": {
+    "id": "hosta",
+    "name": "Hosta",
+    "emoji": "🌿",
+    "category": "perennial",
+    "description": "Shade-loving foliage perennial with bold, textured leaves.",
+    "compatibleZones": ["3","4","5","6","7","8","9"],
+    "defaultSunlight": "shade",
+    "care": {
+      "watering": {
+        "frequencyDays": 5,
+        "rainfallSkipThresholdMM": 20,
+        "heatThresholdF": 88,
+        "heatFrequencyDays": 3,
+        "heatTimingRecommendation": "morning",
+        "notes": "Hostas are relatively forgiving; avoid waterlogged soil."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4, 5],
+        "product": "balanced slow-release granular"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [10, 11], "label": "Fall cutback", "notes": "Cut foliage to the ground after first frost." }
+        ]
+      }
+    }
+  },
+
+  "lilac": {
+    "id": "lilac",
+    "name": "Lilac",
+    "emoji": "🌸",
+    "category": "shrub",
+    "description": "Fragrant spring-blooming shrub; blooms on old wood.",
+    "compatibleZones": ["3","4","5","6","7"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 7,
+        "rainfallSkipThresholdMM": 25,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 4,
+        "heatTimingRecommendation": "early morning",
+        "notes": "Established lilacs are drought-tolerant; deep, infrequent watering is best."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4],
+        "product": "low-phosphorus fertilizer (avoid high nitrogen)"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [5, 6], "label": "Post-bloom shaping", "notes": "Prune immediately after blooms fade — buds for next year set by midsummer." }
+        ]
+      }
+    }
+  },
+
+  "basil": {
+    "id": "basil",
+    "name": "Basil",
+    "emoji": "🌱",
+    "category": "herb",
+    "description": "Warm-season culinary herb; sensitive to cold and drought.",
+    "compatibleZones": ["5","6","7","8","9","10","11"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 2,
+        "rainfallSkipThresholdMM": 12,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 1,
+        "heatTimingRecommendation": "morning",
+        "notes": "Keep soil consistently moist but not soggy; wilts quickly in heat."
+      },
+      "fertilizing": {
+        "schedule": "monthly-growing-season",
+        "months": [5, 6, 7, 8],
+        "product": "diluted balanced liquid fertilizer"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [6, 7, 8, 9], "label": "Pinching", "notes": "Pinch flower buds as soon as they appear to extend harvest." }
+        ]
+      }
+    }
+  },
+
+  "mint": {
+    "id": "mint",
+    "name": "Mint",
+    "emoji": "🌿",
+    "category": "herb",
+    "description": "Vigorous spreading herb; best grown in containers.",
+    "compatibleZones": ["3","4","5","6","7","8","9","10"],
+    "defaultSunlight": "partial",
+    "care": {
+      "watering": {
+        "frequencyDays": 2,
+        "rainfallSkipThresholdMM": 15,
+        "heatThresholdF": 88,
+        "heatFrequencyDays": 1,
+        "heatTimingRecommendation": "morning",
+        "notes": "Mint likes moist but not waterlogged conditions."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4, 5],
+        "product": "light balanced fertilizer"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [6, 7, 8], "label": "Flower pinching", "notes": "Remove flowers to keep leaves flavorful." },
+          { "months": [10, 11], "label": "Fall cutback", "notes": "Cut back to an inch above soil before frost." }
+        ]
+      }
+    }
+  },
+
+  "peony": {
+    "id": "peony",
+    "name": "Peony",
+    "emoji": "🌺",
+    "category": "perennial",
+    "description": "Long-lived perennial with spectacular late-spring blooms.",
+    "compatibleZones": ["3","4","5","6","7","8"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 7,
+        "rainfallSkipThresholdMM": 20,
+        "heatThresholdF": 85,
+        "heatFrequencyDays": 5,
+        "heatTimingRecommendation": "morning",
+        "notes": "Established peonies are drought-tolerant; avoid overwatering."
+      },
+      "fertilizing": {
+        "schedule": "spring-fall",
+        "months": [4, 9],
+        "product": "low-nitrogen fertilizer (avoid high N which reduces blooms)"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [10, 11], "label": "Fall cutback", "notes": "Cut all stems to ground level after frost to prevent botrytis." }
+        ]
+      }
+    }
+  },
+
+  "daylily": {
+    "id": "daylily",
+    "name": "Daylily",
+    "emoji": "🌼",
+    "category": "perennial",
+    "description": "Hardy, adaptable perennial with colorful summer blooms.",
+    "compatibleZones": ["3","4","5","6","7","8","9"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 7,
+        "rainfallSkipThresholdMM": 20,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 4,
+        "heatTimingRecommendation": "morning",
+        "notes": "Very adaptable; drought-tolerant once established."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4, 5],
+        "product": "balanced fertilizer in spring"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [10, 11], "label": "Fall cutback", "notes": "Cut foliage to a few inches above ground after frost." }
+        ]
+      }
+    }
+  },
+
+  "iris": {
+    "id": "iris",
+    "name": "Bearded Iris",
+    "emoji": "💙",
+    "category": "perennial",
+    "description": "Striking spring bloomer grown from rhizomes; prefers well-drained soil.",
+    "compatibleZones": ["3","4","5","6","7","8","9","10"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 10,
+        "rainfallSkipThresholdMM": 15,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 7,
+        "heatTimingRecommendation": "morning",
+        "notes": "Irises are drought-tolerant; standing water causes rhizome rot."
+      },
+      "fertilizing": {
+        "schedule": "spring-fall",
+        "months": [3, 4, 8],
+        "product": "low-nitrogen, high-phosphorus fertilizer"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [6, 7], "label": "Post-bloom cleanup", "notes": "Remove spent stalks; trim foliage fans if diseased." },
+          { "months": [10], "label": "Fall tidy", "notes": "Cut leaves to 6 inches to reduce iris borer habitat." }
+        ]
+      }
+    }
+  },
+
+  "marigold": {
+    "id": "marigold",
+    "name": "Marigold",
+    "emoji": "🌻",
+    "category": "annual",
+    "description": "Easy-care annual with cheerful blooms; great companion plant.",
+    "compatibleZones": ["3","4","5","6","7","8","9","10","11"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 3,
+        "rainfallSkipThresholdMM": 15,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 2,
+        "heatTimingRecommendation": "morning",
+        "notes": "Allow soil to dry slightly between waterings."
+      },
+      "fertilizing": {
+        "schedule": "none",
+        "months": [],
+        "product": "none needed; too much nitrogen reduces blooms"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [6, 7, 8, 9], "label": "Deadheading", "notes": "Remove spent blooms regularly to encourage continuous flowering." }
+        ]
+      }
+    }
+  },
+
+  "pepper": {
+    "id": "pepper",
+    "name": "Pepper",
+    "emoji": "🫑",
+    "category": "vegetable",
+    "description": "Warm-season vegetable; thrives in heat with consistent moisture.",
+    "compatibleZones": ["5","6","7","8","9","10"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 2,
+        "rainfallSkipThresholdMM": 15,
+        "heatThresholdF": 95,
+        "heatFrequencyDays": 1,
+        "heatTimingRecommendation": "early morning",
+        "notes": "Consistent moisture promotes fruiting; avoid wetting foliage."
+      },
+      "fertilizing": {
+        "schedule": "monthly-growing-season",
+        "months": [5, 6, 7, 8],
+        "product": "balanced vegetable fertilizer"
+      },
+      "pruning": {
+        "windows": []
+      }
+    }
+  },
+
+  "cucumber": {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "emoji": "🥒",
+    "category": "vegetable",
+    "description": "Fast-growing summer vegetable; needs consistent watering.",
+    "compatibleZones": ["4","5","6","7","8","9","10"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 2,
+        "rainfallSkipThresholdMM": 15,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 1,
+        "heatTimingRecommendation": "morning",
+        "notes": "Irregular watering causes bitterness; drip irrigation ideal."
+      },
+      "fertilizing": {
+        "schedule": "monthly-growing-season",
+        "months": [5, 6, 7],
+        "product": "vegetable fertilizer; side-dress with compost"
+      },
+      "pruning": {
+        "windows": []
+      }
+    }
+  },
+
+  "rosemary": {
+    "id": "rosemary",
+    "name": "Rosemary",
+    "emoji": "🌿",
+    "category": "herb",
+    "description": "Evergreen Mediterranean herb; drought-tolerant once established.",
+    "compatibleZones": ["6","7","8","9","10","11"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 10,
+        "rainfallSkipThresholdMM": 10,
+        "heatThresholdF": 95,
+        "heatFrequencyDays": 7,
+        "heatTimingRecommendation": "morning",
+        "notes": "Extremely drought-tolerant; root rot from overwatering is the main risk."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4],
+        "product": "diluted balanced fertilizer; less is more"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [3, 4], "label": "Spring shaping", "notes": "Light shaping after new growth appears; do not cut into woody stems." },
+          { "months": [8, 9], "label": "Post-bloom trim", "notes": "Remove spent flower stems." }
+        ]
+      }
+    }
+  },
+
+  "blueberry": {
+    "id": "blueberry",
+    "name": "Blueberry",
+    "emoji": "🫐",
+    "category": "shrub",
+    "description": "Fruiting shrub; needs acidic soil and cross-pollination.",
+    "compatibleZones": ["4","5","6","7","8"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 4,
+        "rainfallSkipThresholdMM": 20,
+        "heatThresholdF": 88,
+        "heatFrequencyDays": 2,
+        "heatTimingRecommendation": "morning",
+        "notes": "Consistent moisture is critical during fruit development."
+      },
+      "fertilizing": {
+        "schedule": "spring-fall",
+        "months": [4, 5, 8],
+        "product": "acid-forming fertilizer (azalea/rhododendron type)"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [2, 3], "label": "Late winter pruning", "notes": "Remove oldest canes; open up the center for light and air." }
+        ]
+      }
+    }
+  },
+
+  "strawberry": {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "emoji": "🍓",
+    "category": "perennial",
+    "description": "Low-growing fruiting perennial; prolific with proper care.",
+    "compatibleZones": ["3","4","5","6","7","8","9","10"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 2,
+        "rainfallSkipThresholdMM": 15,
+        "heatThresholdF": 85,
+        "heatFrequencyDays": 1,
+        "heatTimingRecommendation": "morning",
+        "notes": "Regular watering during fruiting is critical; avoid wetting the berries."
+      },
+      "fertilizing": {
+        "schedule": "spring-fall",
+        "months": [4, 8],
+        "product": "balanced strawberry fertilizer"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [8, 9], "label": "Runner trimming", "notes": "Remove excess runners to focus energy on fruit production." },
+          { "months": [11], "label": "Fall renovation", "notes": "Mow or trim foliage after season; mulch for winter." }
+        ]
+      }
+    }
+  },
+
+  "sunflower": {
+    "id": "sunflower",
+    "name": "Sunflower",
+    "emoji": "🌻",
+    "category": "annual",
+    "description": "Tall, cheerful annual that thrives in heat and full sun.",
+    "compatibleZones": ["3","4","5","6","7","8","9","10","11"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 5,
+        "rainfallSkipThresholdMM": 20,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 3,
+        "heatTimingRecommendation": "morning",
+        "notes": "Water deeply but infrequently; drought-tolerant once established."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [5, 6],
+        "product": "balanced fertilizer at planting; avoid excess nitrogen"
+      },
+      "pruning": {
+        "windows": []
+      }
+    }
+  },
+
+  "coneflower": {
+    "id": "coneflower",
+    "name": "Coneflower (Echinacea)",
+    "emoji": "🌸",
+    "category": "perennial",
+    "description": "Native prairie perennial; pollinator magnet with minimal care needs.",
+    "compatibleZones": ["3","4","5","6","7","8","9"],
+    "defaultSunlight": "full",
+    "care": {
+      "watering": {
+        "frequencyDays": 7,
+        "rainfallSkipThresholdMM": 20,
+        "heatThresholdF": 90,
+        "heatFrequencyDays": 5,
+        "heatTimingRecommendation": "morning",
+        "notes": "Drought-tolerant once established; well-draining soil is important."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4],
+        "product": "light balanced fertilizer; avoid overfeeding"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [3, 4], "label": "Spring cutback", "notes": "Cut back old stems before new growth emerges." }
+        ]
+      }
+    }
+  },
+
+  "azalea": {
+    "id": "azalea",
+    "name": "Azalea",
+    "emoji": "🌺",
+    "category": "shrub",
+    "description": "Spring-blooming acid-loving shrub; spectacular when in flower.",
+    "compatibleZones": ["5","6","7","8","9"],
+    "defaultSunlight": "partial",
+    "care": {
+      "watering": {
+        "frequencyDays": 5,
+        "rainfallSkipThresholdMM": 18,
+        "heatThresholdF": 88,
+        "heatFrequencyDays": 3,
+        "heatTimingRecommendation": "morning",
+        "notes": "Shallow roots dry out quickly; mulch helps retain moisture."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4, 5],
+        "product": "acid-forming azalea/rhododendron fertilizer"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [5, 6], "label": "Post-bloom shaping", "notes": "Prune immediately after flowering; do not prune after July or you'll remove next year's buds." }
+        ]
+      }
+    }
+  },
+
+  "fern": {
+    "id": "fern",
+    "name": "Fern",
+    "emoji": "🌿",
+    "category": "perennial",
+    "description": "Lush foliage perennial for shady, moist spots.",
+    "compatibleZones": ["3","4","5","6","7","8","9"],
+    "defaultSunlight": "shade",
+    "care": {
+      "watering": {
+        "frequencyDays": 3,
+        "rainfallSkipThresholdMM": 18,
+        "heatThresholdF": 85,
+        "heatFrequencyDays": 2,
+        "heatTimingRecommendation": "morning",
+        "notes": "Keep consistently moist; avoid letting ferns dry out completely."
+      },
+      "fertilizing": {
+        "schedule": "spring-only",
+        "months": [4, 5],
+        "product": "light balanced fertilizer or diluted liquid"
+      },
+      "pruning": {
+        "windows": [
+          { "months": [3, 4], "label": "Spring cleanup", "notes": "Remove dead fronds before new fiddleheads emerge." }
+        ]
+      }
+    }
+  }
+}

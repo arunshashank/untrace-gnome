@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Gnome" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#4A7C59" />
+  <meta name="description" content="Your personal garden companion" />
+
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png" />
+
+  <title>Gnome</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/src/styles/variables.css" />
+  <link rel="stylesheet" href="/src/styles/layout.css" />
+  <link rel="stylesheet" href="/src/styles/components.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="splash" class="splash-screen">
+      <div class="splash-inner">
+        <div class="splash-logo">
+          <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="28" cy="28" r="28" fill="#4A7C59"/>
+            <path d="M28 40 C28 40 18 32 18 24 C18 18.477 22.477 14 28 14 C33.523 14 38 18.477 38 24 C38 32 28 40 28 40Z" fill="#F5F0E8" opacity="0.9"/>
+            <path d="M28 40 L28 22" stroke="#4A7C59" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M28 30 C28 30 24 26 21 27" stroke="#4A7C59" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M28 26 C28 26 31 22 34 23" stroke="#4A7C59" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h1 class="splash-title">Gnome</h1>
+        <p class="splash-subtitle">Your garden companion</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
